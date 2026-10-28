@@ -595,6 +595,7 @@ function App() {
           </div>
         </section>
 
+        {/*
         <section id="certificados" className="cert-sec">
           <div className="cert-header reveal">
             <p className="cert-tag">APRENDIZADO CONTÍNUO</p>
@@ -688,6 +689,7 @@ function App() {
             </article>
           </div>
         </section>
+        */}
 
         <section id="projetos" className="proj-sec">
           <div className="proj-header reveal">

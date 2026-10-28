@@ -8,7 +8,7 @@ const linksNavegacao = [
   { id: "sobre", label: "Sobre" },
   { id: "tecnologias", label: "Tecnologias" },
   { id: "formacoes", label: "Formações" },
-  { id: "certificados", label: "Cursos" },
+  //{ id: "certificados", label: "Cursos" },
   { id: "projetos", label: "Projetos" },
   { id: "contato", label: "Contato" },
 ];

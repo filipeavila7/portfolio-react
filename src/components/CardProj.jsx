@@ -27,6 +27,7 @@ export default function CardProj({
 
   return (
     <div className="card">
+
       <div
         className="card-img-box"
         onClick={() => onOpenProject(projeto, fotoAtual)}
@@ -40,11 +41,14 @@ export default function CardProj({
 
         {totalFotos > 1 && (
           <>
+            
             <span className="card-badge-count">
               <FaImages className="card-badge-icon" />
               {fotoAtual + 1}/{totalFotos}
             </span>
 
+
+            {/*
             <button
               type="button"
               className="card-nav-btn card-nav-prev"
@@ -64,7 +68,8 @@ export default function CardProj({
             >
               <FaChevronRight />
             </button>
-
+          */}
+            {/*
             <div className="card-dots">
               {listaImagens.map((_, idx) => (
                 <button
@@ -79,6 +84,7 @@ export default function CardProj({
                 />
               ))}
             </div>
+*/}
           </>
         )}
       </div>

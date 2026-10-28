@@ -344,7 +344,7 @@
 }
 
 .modal-close{
-    position: absolute;
+    position: fixed;
     top: 18px;
     right: 18px;
     width: 42px;
@@ -355,6 +355,11 @@
     color: rgb(255, 255, 255);
     cursor: pointer;
     z-index: 2;
+}
+
+.modal-close:hover{
+    transform: scale(0.95);
+     background: rgba(62, 62, 62, 0.65);
 }
 
 .modal-carousel-wrapper {

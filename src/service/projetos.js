@@ -14,7 +14,7 @@ export const projetos = [
       asset("proj1-3.png"),
       asset("proj1-4.png"),
     ],
-    tags: ["React", "Spring Boot", "JWT"],
+    tags: ["React", "Spring Boot", "Type-script"],
     tipo: "ANDAMENTO",
     linksProjeto: [
       {
@@ -48,7 +48,7 @@ export const projetos = [
       asset("proj12-3.png"),
       asset("proj12-4.png"),
     ],
-    tags: ["Type-script", "Spring Boot", "JWT"],
+    tags: ["Type-script", "Spring Boot", "React"],
     tipo: "FULL",
     linksProjeto: [
       {
