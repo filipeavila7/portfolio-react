@@ -36,6 +36,40 @@ export const projetos = [
     ],
   },
   {
+    titulo: "Nulvora - Ecommerce geek",
+    descricaoCurta:
+      "Uma loja virtual do universo geek, com mangás, figures e games, oferecendo uma experiência de compra completa, atendimento inteligente com IA e uma área exclusiva para administração de pedidos e vendas.",
+    descricaoDetalhada:
+      "E-commerce geek desenvolvido com Java e Spring Boot, com foco em gerenciamento de pedidos, controle de estoque com reserva temporária e segurança baseada em JWT e Spring Security. Possui área administrativa dedicada ao gerenciamento e processamento de pedidos, além do Nulvora AI, um assistente virtual integrado com Spring AI e Google Gemini, capaz de utilizar ferramentas do backend para realizar buscas inteligentes no catálogo e auxiliar os clientes em suas decisões de compra. Conta também com integração ao Stripe para processamento de pagamentos, Melhor Envio para cálculo de fretes e rastreamento de pedidos, e ViaCEP para facilitar o preenchimento de endereços.",
+    imagem: asset("proj14.png"),
+    imagens: [
+      asset("proj14.png"),
+      asset("proj14-2.png"),
+      asset("proj14-3.png"),
+      asset("proj14-4.png"),
+    ],
+    tags: ["Spring AI", "Spring Boot", "Type-script"],
+    tipo: "ANDAMENTO",
+    linksProjeto: [
+      {
+        label: "Aplicação principal",
+        descricao: "Sem deploy no momento",
+      },
+    ],
+    linksGit: [
+      {
+        label: "Frontend",
+        descricao: "Repositório React do projeto",
+        href: "https://github.com/filipeavila7/Ecommerce-Nulvora-front.git",
+      },
+      {
+        label: "Backend",
+        descricao: "API Spring Boot do projeto",
+        href: "https://github.com/filipeavila7/Ecommerce-Nulvora-api.git",
+      },
+    ],
+  },
+  {
     titulo: "Ametisty - Gerenciador de gastos",
     descricaoCurta:
       "Gerenciador de gastos para famílias com controle financeiro compartilhado ",
@@ -138,7 +172,7 @@ export const projetos = [
     imagem: asset("proj4.jpeg"),
     imagens: [
       asset("proj4.jpeg"),
-    
+
     ],
     tags: ["Java-Script"],
     tipo: "PAGINA",
@@ -194,7 +228,7 @@ export const projetos = [
     imagem: asset("proj11.png"),
     imagens: [
       asset("proj11.png"),
-     
+
     ],
     tags: ["Java-Script", "HTML", "CSS"],
     tipo: "PAGINA",
@@ -221,7 +255,7 @@ export const projetos = [
     imagem: asset("proj6.jpeg"),
     imagens: [
       asset("proj6.jpeg"),
-      
+
     ],
     tags: ["Java-Script", "Flask", "C++"],
     tipo: "FULL",
@@ -247,7 +281,7 @@ export const projetos = [
     imagem: asset("proj7.jpeg"),
     imagens: [
       asset("proj7.jpeg"),
-     
+
     ],
     tags: ["Java-Script", "Flask"],
     tipo: "FULL",
@@ -274,7 +308,7 @@ export const projetos = [
     imagem: asset("proj8.jpeg"),
     imagens: [
       asset("proj8.jpeg"),
-  
+
     ],
     tags: ["Python", "Flask"],
     tipo: "API",
@@ -301,7 +335,7 @@ export const projetos = [
     imagem: asset("proj9.jpeg"),
     imagens: [
       asset("proj9.jpeg"),
-   
+
     ],
     tags: ["Python", "Flet"],
     tipo: "FULL",
@@ -319,6 +353,6 @@ export const projetos = [
       },
     ],
   },
- 
+
 ];
 
